@@ -1,76 +1,51 @@
 <h1 align="center">Hello there, I'm Diogo Bettencourt</h1>
-<h3 align="center">Computer Engineering Student • Backend & Systems Programming</h3>
+<h3 align="center">Software Developer • Systems Engineering • AI Tooling</h3>
 
 <p align="center">
-Studying Computer Engineering at Instituto Politécnico de Setúbal (IPS)<br>
-Focused on backend development, systems programming, and building software systems from the ground up.
+Professional software developer specializing in C++ and systems architecture.<br>
+Currently building autonomous AI tooling and crafting modular backend systems.
 </p>
 
 ---
 
 ## About Me
 
-- Computer Engineering student at **Instituto Politécnico de Setúbal (IPS)**  
-- Focused on **Backend Development & Systems Programming**  
-- Experienced with **Game Development** using C#, Unity, and Godot  
-- Comfortable with **Linux systems & command-line tools**  
-- Interested in **low-level programming, performance, and software architecture**  
-- Improving **C++ and systems programming** skills  
+- Professional C++ Developer working on high-performance backend systems and modular architectures.
+- Creator of **[Atlas](https://github.com/DiogoBettencourt/atlas)**, a C++20 workspace platform featuring ReAct execution loops and local LLM integration via Ollama.
+- Deeply interested in low-level programming, software performance, and bringing AI capabilities directly into local developer workflows.
 
 ---
 
 ## Tech Stack
 
-### Programming Languages
+### Core Languages & Tools
 <p>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C++20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" />
 <img src="https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
 </p>
 
-### Frameworks & Tools
+### Systems & Environment
 <p>
-<img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" />
-<img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
-### Productivity & Collaboration
-<p>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
-<img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
-<img src="https://img.shields.io/badge/CLI-000000?style=for-the-badge&logo=terminal&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black" />
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
 ---
 
-## Goals
+## What I'm Doing
 
-- Become a strong **backend & systems developer**  
-- Deepen understanding of **software systems & infrastructure**  
-- Contribute to **open-source projects**  
-- Improve through **hands-on projects**  
-
----
-
-## Interests
-
-- Backend Systems & Software Architecture  
-- Systems Programming & Performance Optimization  
-- Linux & System Tools  
-- Building Practical Tools & Projects  
-- Game Development  
+- **Atlas Platform:** Actively developing my C++20 AI platform, managing session pipelines, tool execution, and testing local models for autonomous project workflows.
+- **When I'm Offline:** You can usually find me thinking about what I can build and automate next.
 
 ---
 
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/DiogoSBettencourt)  
-- Email: [diogo.s.bettencourt@gmail.com](mailto:diogo.s.bettencourt@gmail.com)  
+- Email: [diogo.s.bettencourt@gmail.com](mailto:diogo.s.bettencourt@gmail.com)
