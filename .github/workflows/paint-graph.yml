@@ -1,0 +1,35 @@
+name: Paint contribution graph
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/**
+      - .github/workflows/paint-graph.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paint-graph-${{ github.ref }}
+
+jobs:
+  paint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repaint
+        run: python3 scripts/paint_graph.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+      - name: Save if it changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Repaint contribution graph"
+          git push
