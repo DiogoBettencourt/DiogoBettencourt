@@ -1,0 +1,32 @@
+name: Draw warnings
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/**
+      - .github/workflows/draw-warnings.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: draw-warnings-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the warnings
+        run: python3 scripts/draw_warnings.py
+      - name: Save if it changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Redraw the warnings"
+          git push
