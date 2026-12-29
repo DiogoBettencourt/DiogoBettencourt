@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/night.svg" width="100%" alt="Diogo Bettencourt, software developer, autonomous driving. A night sky painted entirely in code, with four swirling stars: C++, Rust, Python and C, each written in its own language." />
+<img src="assets/profile.svg" width="100%" alt="Diogo Bettencourt, software developer. A painted night sky with golden swirls in the style of Van Gogh, and a rubber duck with a bandaged ear floating beneath them." />
 </p>
 
 <p align="center">
