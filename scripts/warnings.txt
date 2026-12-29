@@ -1,0 +1,12 @@
+# One joke per line: warning | help
+# The profile shows the next one each day. Add, change or delete lines freely.
+unused variable: `sleep` | consider closing the laptop
+function `go_outside` is never used | try calling it once
+value `weekend` moved into `side_project` | consider borrowing it instead
+unreachable code after `just_one_more_fix()` | this has been true since 2 am
+`todo!()` has been here for six months | it lives here now
+unused import: `documentation` | the code explains itself, probably
+comparison is always true: `works_on_my_machine` | consider shipping the machine
+all tests passed on the first try | this is suspicious, run them again
+variable `plan` does not need to be mutable | it will be by tomorrow
+`coffee` does not live long enough | consider using a bigger cup
