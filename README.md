@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/profile.svg" width="100%" alt="Diogo Bettencourt, software developer. Currently working on autonomous driving. Also builds lots of tools, mostly to automate things and improve developer workflows. Languages: C++, Rust, C, Python. Toolkit: Linux, CMake, Git, GitHub, Ollama, REST APIs. Interests: low-level programming, software performance, local AI tooling." />
+<img src="assets/profile.svg" width="100%" alt="Diogo Bettencourt, software developer. Autonomous driving. A short Rust program sits beside the scene it paints: a night sky with golden swirls after Van Gogh. Tech stack: C++, Rust, C, Python, Linux, CMake, Git, GitHub, Ollama, REST APIs." />
 </p>
 
 <p align="center">
