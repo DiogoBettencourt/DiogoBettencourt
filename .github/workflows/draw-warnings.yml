@@ -1,4 +1,4 @@
-name: Daily warning
+name: Draw warnings
 
 on:
   schedule:
@@ -7,13 +7,13 @@ on:
   push:
     paths:
       - scripts/**
-      - .github/workflows/daily-warning.yml
+      - .github/workflows/draw-warnings.yml
 
 permissions:
   contents: write
 
 concurrency:
-  group: daily-warning-${{ github.ref }}
+  group: draw-warnings-${{ github.ref }}
 
 jobs:
   update:
@@ -21,12 +21,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Pick today's warning
-        run: python3 scripts/daily_warning.py
+      - name: Draw the warnings
+        run: python3 scripts/draw_warnings.py
       - name: Save if it changed
         run: |
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Show today's warning"
+          git commit -am "Redraw the warnings"
           git push

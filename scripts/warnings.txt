@@ -1,5 +1,5 @@
 # One joke per line: warning | help
-# The profile shows the next one each day. Add, change or delete lines freely.
+# The profile cycles through all of them. Add, change or delete lines freely.
 unused variable: `sleep` | consider closing the laptop
 function `go_outside` is never used | try calling it once
 value `weekend` moved into `side_project` | consider borrowing it instead
